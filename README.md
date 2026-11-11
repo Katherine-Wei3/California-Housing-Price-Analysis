@@ -17,7 +17,6 @@ should be prioritized for housing intervention?
 ## Dataset
 **California Housing Dataset** (20,640 records, 1990 U.S. Census)  
 **Visualization Tool:** Omni Data Platform  
-**Live Dashboard:** [insert Omni share link]
 
 ---
 
